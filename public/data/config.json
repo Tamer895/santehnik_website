@@ -1,0 +1,16 @@
+{
+    "city_for_landing": "в Москве",
+    "city": "Москва",
+    "address": "Ипатьевский переулок, 7",
+    
+    "phone": "+7 499 711-51-40",
+    "tel_link": "84997115140",
+    "email": "rip-tehremstiralka@yandex.ru",
+    "ie": "ИП Дьячин Александр Сергеевич",
+    "inn": "340603817660",
+    "ogrnip": "322508100574782",
+    "token": "2d9cbcd376c43532627d2433dd9dc592df6a47ca68bd564598fae99661629de341ea3d7d317cc842",
+    "api_route": "https://cpa.ruki-iz-plech.ru/api/leads/create",
+
+    "yandex_map_link": "https://yandex.kz/map-widget/v1/?ll=37.630041%2C55.754872&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgoxNDkxNDYxMDYwEkbQoNC-0YHRgdC40Y8sINCc0L7RgdC60LLQsCwg0JjQv9Cw0YLRjNC10LLRgdC60LjQuSDQv9C10YDQtdGD0LvQvtC6LCA3IgoNKYUWQhX9BF9C&z=16.87"
+}
